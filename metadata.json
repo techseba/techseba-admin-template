@@ -1,0 +1,6 @@
+{
+  "name": "Admin Dashboard",
+  "description": "Responsive admin dashboard panel, premium product showcase storefront, comprehensive all-products catalog page with multi-facet filters and layout toggles, and feature-rich product detail page (PDP) built with HTML, Tailwind CSS, and Alpine.js. Includes interactive image zoom gallery, dynamic variant & warranty selectors, frequently bought together bundles, shipping estimator, reviews, cart, and authentication suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
